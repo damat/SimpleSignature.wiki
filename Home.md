@@ -1,9 +1,12 @@
 ##  Simple Signature for Google Docs Add-on
-Simple Signature is an add-on for Google Docs that helps sign digital documents with no hassle. Just type in your name, pick the handwritten font you like, tweak the color if needed and hit Insert Signature button. 
+Simple Signature allows you to sign documents with no hassle. Just draw your signature, upload a photo/scan or type in your name, pick the handwritten font you like, tweak the color you like and hit Insert Signature button. 
 
-Works perfectly for signing contracts, invoices, agreements and all kinds of documents. 
+Your signature will be placed as an image above the text. So you can easily move it around the document, resize as needed, rotate and duplicate if needed. 
+
+Works perfectly for signing contracts, invoices, agreements and all kind of documents. 
 
 Multi-language support: Latin, Indian Devanagari, Cyrillic.
+
 
 ## Getting Started 
 Using Simple Signature it extremely simple. Click on Add-ons > Simple Signature > Insert signature:
